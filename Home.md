@@ -1,6 +1,6 @@
 
 ***
-## Last known working configuration on Ubuntu 18.04
+## Last known working configuration on Ubuntu 18.04 and Debian 10
 ***
 ###########################################<br>
 ### Add this in officeonline-install.cfg file:
